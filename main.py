@@ -8,6 +8,8 @@ This is the main entry point for the CLI application.
 from src import check_api_key, check_database, build_graph, RECURSION_LIMIT
 
 
+import utils.transport
+import utils.session
 def main():
     """Run the RestroBot - AI ordering system."""
     # Check API key before starting
