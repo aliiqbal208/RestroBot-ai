@@ -307,4 +307,6 @@ async def get_menu_endpoint():
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     uvicorn.run(app, host="0.0.0.0", port=8000)
